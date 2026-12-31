@@ -9,7 +9,7 @@
     "express": "^5.2.1",
     "express-rate-limit": "^8.5.1",
     "mongodb": "^7.9.1",
-    "mongoose": "^9.13.4",
+    "mongoose": "^9.13.5",
     "mysql": "^2.18.1",
     "uuid": "^14.0.0"
   },
